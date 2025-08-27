@@ -1,0 +1,24 @@
+uv documenta 
+install
+window copy
+cmd paste
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+cmd check
+uv --version
+pip --version
+
+++++++++++++++++++++
+new folder
+agent cls1 cmd uv init main.py
+print("hello world")
+cmd cls1 uv run main.py
+
+//api key
+https://console.cloud.google.com/iam-admin/settings?inv=1&invt=AbzeMA&project=abc123-460813&pli=1  
+ggogel ai studio                             
+
+++++++++++++++++++
+openai agents sdk
+cmd cls1 
+uv add openai-agents
+python decouple
